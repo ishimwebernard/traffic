@@ -1,0 +1,6 @@
+train: C:\Users\DIGITAL AXIS\Documents\Code\ML Projects\Traffic\train
+val: C:\Users\DIGITAL AXIS\Documents\Code\ML Projects\Traffic\train
+
+nc: 1
+
+names: ["car"]
